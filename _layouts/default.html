@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="icon" href="{{ '/images/branding/dp-flat-crest.jpg' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Great+Vibes&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/images/branding/dp-flat-crest.jpg' | relative_url }}" alt=""><span>Drama Period <em>Wiki</em></span></a>
+  <nav>
+    <a href="{{ '/cast.html' | relative_url }}">Cast</a>
+    <a href="{{ '/schools/america-high.html' | relative_url }}">America High</a>
+    <a href="{{ '/schools/sterling-crest-academy.html' | relative_url }}">Sterling Crest</a>
+    <a href="{{ '/episodes.html' | relative_url }}">Episodes</a>
+    <a href="{{ '/locations.html' | relative_url }}">Locations</a>
+    <a href="{{ '/glossary.html' | relative_url }}">Glossary</a>
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer>
+  <p>Class is in session. So is the drama.</p>
+  <p><a href="https://www.tiktok.com/@dramaperiodtv">TikTok</a> · <a href="https://www.youtube.com/@dramaperiodtv">YouTube</a> · <a href="https://dramaperiodtv.com">dramaperiodtv.com</a></p>
+</footer>
+<script>
+// Links written for GitHub (page.md) point at the built pages (page.html) on the site.
+document.querySelectorAll('a[href]').forEach(function (a) {
+  var h = a.getAttribute('href');
+  if (/^[a-z]+:/i.test(h)) return;
+  a.setAttribute('href', h.replace(/README\.md(#|$)/, 'index.html$1').replace(/\.md(#|$)/, '.html$1'));
+});
+document.querySelectorAll('thead').forEach(function (h) {
+  if (!h.textContent.trim()) h.remove();
+});
+</script>
+</body>
+</html>
