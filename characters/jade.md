@@ -14,7 +14,7 @@
 | **Traits** | Smart, loyal, unfiltered |
 | **Grade** | [Add grade] |
 
-Jade tells it like it is, which gets her into trouble when she tells Mae what she saw in Episode 2. Episode 4 turns her life upside down when roses arrive that Will didn't send.
+Jade tells it like it is, even when the truth is the last thing anyone wants to hear.
 
 <br clear="right">
 
@@ -31,19 +31,19 @@ Long dark curls, worn down, in a ponytail or in braids, gold hoops.
 
 ## Relationships
 
-- **Will**: her boyfriend, the couple everyone compares themselves to (tested in Episode 4)
+- **Will**: her boyfriend; the couple everyone compares themselves to
 - **Parker** (Sterling Crest): her cousin
-- **Jason**: the new student she mentors, and her secret admirer
-- **Mae**: close friend; FaceTime confidante in Episode 5
+- **Jason**: the new student she mentors
+- **Mae**: close friend
 
 ## Episodes
 
-- [Episode 2 Part 1 · My Two Best Friends Are Dating?!](../episodes.md#episode-2)
-- [Episode 2 Part 2 · The Confession](../episodes.md#episode-2)
-- [Episode 3 Part 2 · The Betrayal](../episodes.md#episode-3)
-- [Episode 4 Part 1 · Roses Are Red…](../episodes.md#episode-4)
-- [Episode 4 Part 2 · The Secret Admirer](../episodes.md#episode-4)
-- [Episode 5 · Girl, We Need to Talk…](../episodes.md#episode-5)
+- Episode 2 Part 1 · My Two Best Friends Are Dating?!
+- Episode 2 Part 2 · The Confession
+- Episode 3 Part 2 · The Betrayal
+- Episode 4 Part 1 · Roses Are Red…
+- Episode 4 Part 2 · The Secret Admirer
+- Episode 5 · Girl, We Need to Talk…
 
 ## Pose sheets
 

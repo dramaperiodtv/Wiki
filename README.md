@@ -56,7 +56,7 @@ Plus [Jason Bailey](characters/jason.md), the new student. Full list on the [Cas
 
 - **[Cast](cast.md):** every character, their looks, outfits and relationships
 - **[America High School](schools/america-high.md)** and **[Sterling Crest Academy](schools/sterling-crest-academy.md):** history, crests, traditions, campus
-- **[Episodes](episodes.md):** Semester 1 so far, plus promos
+- **[Episodes](episodes.md):** Semester 1 titles, main cast and verdict questions
 - **[Locations](locations.md):** every set, from the hallway to Belle's Sweet 16
 - **[Glossary](glossary.md):** show vocabulary, the catchphrase, the sting and other signatures
 - **[Brand](branding.md):** logo, colors, format and content rules

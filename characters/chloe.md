@@ -38,12 +38,12 @@ Blonde curly updo, blue eyes, gold hoops and layered heart necklaces. Her signat
 
 ## Episodes
 
-- [Episode 1 · The Screenshot War](../episodes.md#episode-1)
-- [Episode 3 Part 1 · You're Not Invited](../episodes.md#episode-3)
-- [Episode 3 Part 2 · The Betrayal](../episodes.md#episode-3)
-- [Episode 4 Part 1 · Roses Are Red…](../episodes.md#episode-4)
-- [Episode 4 Part 2 · The Secret Admirer](../episodes.md#episode-4)
-- [Episode 5 · Girl, We Need to Talk…](../episodes.md#episode-5) (voice-over verdict)
+- Episode 1 · The Screenshot War
+- Episode 3 Part 1 · You're Not Invited
+- Episode 3 Part 2 · The Betrayal
+- Episode 4 Part 1 · Roses Are Red…
+- Episode 4 Part 2 · The Secret Admirer
+- Episode 5 · Girl, We Need to Talk… (voice-over verdict)
 
 ## Pose sheets
 

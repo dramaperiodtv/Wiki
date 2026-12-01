@@ -14,7 +14,7 @@
 | **Traits** | Risk-taking, unpredictable, fun |
 | **Grade** | [Add grade] |
 
-Tucker is the one who gets played in the pilot: Chloe sends him fake proof that Belle cheated.
+Tucker never knows what he will do next, and neither does anyone else.
 
 <br clear="right">
 
@@ -30,12 +30,12 @@ Dark brown wavy hair, no cap.
 
 ## Relationships
 
-- **Belle**: dating at the start of the pilot; he breaks up with her over the fake screenshots
+- **Belle**: dating at the start of Season 1
 
 ## Episodes
 
-- [Episode 1 · The Screenshot War](../episodes.md#episode-1)
-- [Episode 3 Part 1 · You're Not Invited](../episodes.md#episode-3) (party guest)
+- Episode 1 · The Screenshot War
+- Episode 3 Part 1 · You're Not Invited (party guest)
 
 ## Pose sheets
 

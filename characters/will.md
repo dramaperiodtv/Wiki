@@ -14,7 +14,7 @@
 | **Traits** | Loyal, funny, real |
 | **Grade** | [Add grade] |
 
-Will is the steady one, which is why "Jade, I didn't get you those flowers" lands so hard in Episode 4.
+Will is the steady one: loyal, funny, and always real with his friends.
 
 <br clear="right">
 
@@ -30,13 +30,13 @@ Short brown curls, stud earrings.
 
 ## Relationships
 
-- **Jade**: his girlfriend, until someone else sends her roses
+- **Jade**: his girlfriend
 
 ## Episodes
 
-- [Episode 4 Part 1 · Roses Are Red…](../episodes.md#episode-4)
-- [Episode 4 Part 2 · The Secret Admirer](../episodes.md#episode-4)
-- [Episode 5 · Girl, We Need to Talk…](../episodes.md#episode-5) (talked about)
+- Episode 4 Part 1 · Roses Are Red…
+- Episode 4 Part 2 · The Secret Admirer
+- Episode 5 · Girl, We Need to Talk… (talked about)
 
 ## Pose sheets
 

@@ -15,15 +15,13 @@ Things the wiki doesn't know yet. Fill these in and update the pages.
 
 ## Schools
 
-- [ ] Rival school name: the school brand sheet says **Sterling Crest Academy**; some production notes say "Sterling Crest High". The wiki uses Academy.
 - [ ] Is there a town name, and which river separates the two schools?
 - [ ] Teachers and staff beyond Dr. Harden (science).
 
 ## Episodes
 
-- [ ] Some captions were machine-transcribed. Check episode summaries against the final scripts.
-- [ ] Episode 2 Part 2 and Episode 3 Part 1 verdict questions.
-- [ ] Release dates for each episode.
+- [ ] Verdict questions for Episode 2 Part 2 and Episode 3 Part 1.
+- [ ] Release dates, once episodes are posted.
 
 ## Sets
 

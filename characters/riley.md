@@ -14,7 +14,7 @@
 | **Traits** | Funny, impulsive, fearless |
 | **Grade** | [Add grade] |
 
-If there is a video, a screenshot or a secret, Riley has it. In the pilot she recorded Chloe making fake screenshots ("Got your a** in 4K"), and at Belle's Sweet 16 she arrived with leaked messages.
+If there is a video, a screenshot or a secret, Riley has it, and she is usually the one who reveals the drama.
 
 <br clear="right">
 
@@ -35,12 +35,12 @@ Long crimped auburn waves in a high ponytail with a red scrunchie, freckles, gol
 
 ## Episodes
 
-- [Episode 1 · The Screenshot War](../episodes.md#episode-1)
-- [Episode 2 Part 1 · My Two Best Friends Are Dating?!](../episodes.md#episode-2)
-- [Episode 2 Part 2 · The Confession](../episodes.md#episode-2)
-- [Episode 3 Part 1 · You're Not Invited](../episodes.md#episode-3)
-- [Episode 3 Part 2 · The Betrayal](../episodes.md#episode-3)
-- [Episode 4 Part 1 · Roses Are Red…](../episodes.md#episode-4)
+- Episode 1 · The Screenshot War
+- Episode 2 Part 1 · My Two Best Friends Are Dating?!
+- Episode 2 Part 2 · The Confession
+- Episode 3 Part 1 · You're Not Invited
+- Episode 3 Part 2 · The Betrayal
+- Episode 4 Part 1 · Roses Are Red…
 
 ## Pose sheets
 

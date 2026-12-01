@@ -14,7 +14,7 @@
 | **Traits** | Sweet, observant, bold |
 | **Grade** | [Add grade] |
 
-Mae is quiet until she isn't. In Episode 3 Part 2 it turns out she knew about Belle's messages since before Homecoming nominations and kept it to herself.
+Mae is quiet until she isn't. She notices everything, and she knows more than she says.
 
 <br clear="right">
 
@@ -31,16 +31,15 @@ Long black hair (bun or waves), very fair porcelain skin, gold hoops.
 ## Relationships
 
 - Single
-- **Ethan**: Episode 2 centers on what happens between them and Riley
 - **Jade**: close friend
 
 ## Episodes
 
-- [Episode 2 Part 1 · My Two Best Friends Are Dating?!](../episodes.md#episode-2)
-- [Episode 2 Part 2 · The Confession](../episodes.md#episode-2)
-- [Episode 3 Part 2 · The Betrayal](../episodes.md#episode-3)
-- [Episode 4 Part 1 · Roses Are Red…](../episodes.md#episode-4)
-- [Episode 5 · Girl, We Need to Talk…](../episodes.md#episode-5)
+- Episode 2 Part 1 · My Two Best Friends Are Dating?!
+- Episode 2 Part 2 · The Confession
+- Episode 3 Part 2 · The Betrayal
+- Episode 4 Part 1 · Roses Are Red…
+- Episode 5 · Girl, We Need to Talk…
 
 ## Pose sheets
 

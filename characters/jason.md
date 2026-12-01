@@ -14,7 +14,7 @@
 | **Traits** | Sweet, earnest |
 | **Grade** | [Add grade] |
 
-Jason is new at America High. In Episode 4 he sends Jade red roses and a love note without signing it, which blows up her relationship with Will. In Episode 5 he texts to apologize.
+Jason is new at America High, and Jade is the mentor helping him settle in.
 
 <br clear="right">
 
@@ -28,13 +28,13 @@ Burgundy sweater, jeans, white sneakers, gold cross necklace.
 
 ## Relationships
 
-- **Jade**: she's his mentor helping him settle in, and he's her secret admirer
+- **Jade**: his mentor at America High
 
 ## Episodes
 
-- [Episode 4 Part 1 · Roses Are Red…](../episodes.md#episode-4) (background)
-- [Episode 4 Part 2 · The Secret Admirer](../episodes.md#episode-4)
-- [Episode 5 · Girl, We Need to Talk…](../episodes.md#episode-5) (text)
+- Episode 4 Part 1 · Roses Are Red… (background)
+- Episode 4 Part 2 · The Secret Admirer
+- Episode 5 · Girl, We Need to Talk… (text)
 
 ## Pose sheets
 

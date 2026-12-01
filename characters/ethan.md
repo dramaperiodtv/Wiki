@@ -14,7 +14,7 @@
 | **Traits** | Competitive, loyal, genuine |
 | **Grade** | [Add grade] |
 
-Jade spots Ethan with Riley in the hallway in Episode 2, and the question of what was going on drives both parts.
+Ethan plays to win, on the field and off it.
 
 <br clear="right">
 
@@ -30,12 +30,12 @@ Sandy-blonde curls, light freckles.
 ## Relationships
 
 - Single
-- **Mae** and **Riley**: the Episode 2 misunderstanding
+- Friends with the Crew
 
 ## Episodes
 
-- [Episode 2 Part 1 · My Two Best Friends Are Dating?!](../episodes.md#episode-2)
-- [Episode 2 Part 2 · The Confession](../episodes.md#episode-2)
+- Episode 2 Part 1 · My Two Best Friends Are Dating?!
+- Episode 2 Part 2 · The Confession
 
 ## Pose sheets
 

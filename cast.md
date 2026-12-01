@@ -38,7 +38,7 @@ The four boys in their orbit.
 
 | Pair or group | Status | What it drives |
 |---|---|---|
-| Jade + Will | Dating | The couple everyone knows and loves; tested by Jason's roses in Episode 4 |
+| Jade + Will | Dating | The couple everyone knows and loves |
 | Chloe + Bo | Childhood connection since second grade | Will-they-won't-they |
 | Chloe + Belle | Best friends | Loyalty tested: the Season 1 betrayal |
 | Jade + Parker | Cousins | The bridge between America High and Sterling Crest |

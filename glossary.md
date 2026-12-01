@@ -38,8 +38,8 @@ The title sequence (Opening v6) plays right after the cold-open hook in every ep
 
 - **The Period Blink:** after a snappy line, a character looks straight into the camera. The music cuts out, she blinks once slowly, then hard cut to the other person's reaction. At most two an episode.
 - **Confessionals:** reality-TV style, the character talks to the camera from a booth, with a REC bug and a name banner.
-- **Plaid cards:** the green plaid transition cards with the crest, like "LATER / that day" or "SATURDAY NIGHT / Belle's Sweet 16".
-- **The verdict:** every episode ends on a question for the comments, often with two vote cards (Team Belle vs. Team Mae), then the crest and "TO BE CONTINUED...".
+- **Plaid cards:** the green plaid transition cards with the crest, like "LATER / that day".
+- **The verdict:** every episode ends on a question for the comments, often with two vote cards, then the crest and "TO BE CONTINUED...".
 
 ## Episode structure
 

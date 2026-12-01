@@ -14,7 +14,7 @@
 | **Traits** | Confident, charming, social |
 | **Grade** | [Add grade] |
 
-Bo hasn't had a big episode yet. The Chloe-and-Bo question (already together, or not yet?) is still open.
+Bo can talk his way into, or out of, anything.
 
 <br clear="right">
 

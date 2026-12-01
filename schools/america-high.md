@@ -65,4 +65,4 @@ More sets on the [Locations](../locations.md) page.
 **The Boys:** [Bo](../characters/bo.md), [Ethan](../characters/ethan.md), [Will](../characters/will.md), [Tucker](../characters/tucker.md)
 **Recurring:** [Jason Bailey](../characters/jason.md), the new student
 
-**Faculty mentioned:** Dr. Harden, the science teacher who "does not play" (Episode 5).
+**Faculty mentioned:** Dr. Harden, the science teacher who "does not play".
