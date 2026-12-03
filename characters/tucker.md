@@ -36,16 +36,3 @@ Dark brown wavy hair, no cap.
 
 - Episode 1 · The Screenshot War
 - Episode 3 Part 1 · You're Not Invited (party guest)
-
-## Pose sheets
-
-**tucker-america-high-sweatshirt**
-
-![tucker-america-high-sweatshirt](../images/cast-sheets/tucker-america-high-sweatshirt.jpg)
-
-**tucker-home-white-tee**
-
-![tucker-home-white-tee](../images/cast-sheets/tucker-home-white-tee.jpg)
-
----
-*Yearbook photo: placeholder cut from the pose sheet. Replace `images/yearbook/tucker.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

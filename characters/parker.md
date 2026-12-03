@@ -35,20 +35,3 @@ Dark brown shoulder-length waves, gold hoops.
 ## Episodes
 
 - None yet
-
-## Pose sheets
-
-**parker-sterling-crest-a**
-
-![parker-sterling-crest-a](../images/cast-sheets/parker-sterling-crest-a.jpg)
-
-**parker-sterling-crest-b**
-
-![parker-sterling-crest-b](../images/cast-sheets/parker-sterling-crest-b.jpg)
-
-**parker-home-pink-pajamas-seated**
-
-![parker-home-pink-pajamas-seated](../images/cast-sheets/parker-home-pink-pajamas-seated.jpg)
-
----
-*Yearbook photo: placeholder cut from the pose sheet. Replace `images/yearbook/parker.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

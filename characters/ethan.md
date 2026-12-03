@@ -36,16 +36,3 @@ Sandy-blonde curls, light freckles.
 
 - Episode 2 Part 1 · My Two Best Friends Are Dating?!
 - Episode 2 Part 2 · The Confession
-
-## Pose sheets
-
-**ethan-varsity-hoodie**
-
-![ethan-varsity-hoodie](../images/cast-sheets/ethan-varsity-hoodie.jpg)
-
-**ethan-puppet-sheet**
-
-![ethan-puppet-sheet](../images/cast-sheets/ethan-puppet-sheet.jpg)
-
----
-*Yearbook photo: placeholder cut from the pose sheet. Replace `images/yearbook/ethan.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*
