@@ -14,7 +14,7 @@
 | **Traits** | Charismatic, romantic, dramatic |
 | **Grade** | [Add grade] |
 
-Chloe is the main character and the voice of the show: she asks the verdict question at the end of most episodes. When she does something that upsets someone, she gets the line every episode is built around (see [Catchphrase](../glossary.md#the-catchphrase)).
+Chloe is the main character and the voice of the show: she asks the verdict question at the end of most episodes.
 
 <br clear="right">
 
