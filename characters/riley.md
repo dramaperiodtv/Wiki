@@ -14,7 +14,7 @@
 | **Traits** | Funny, impulsive, fearless |
 | **Birthday** | [April 8](../birthdays.md) |
 | **Zodiac** | ♈ Aries: Fearless, impulsive, thrives on chaos |
-| **Grade** | [Add grade] |
+| **Grade** | 11th grade (junior) |
 
 If there is a video, a screenshot or a secret, Riley has it, and she is usually the one who reveals the drama.
 

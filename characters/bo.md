@@ -14,7 +14,7 @@
 | **Traits** | Confident, charming, social |
 | **Birthday** | [June 11](../birthdays.md) |
 | **Zodiac** | ♊ Gemini: Charming, flirtatious, smooth talker |
-| **Grade** | [Add grade] |
+| **Grade** | 11th grade (junior) |
 
 Bo can talk his way into, or out of, anything.
 

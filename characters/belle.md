@@ -14,7 +14,7 @@
 | **Traits** | Polished, popular, influential |
 | **Birthday** | [August 9](../birthdays.md) |
 | **Zodiac** | ♌ Leo: Glamorous, confident, loves attention and being the It Girl |
-| **Grade** | [Add grade] |
+| **Grade** | 11th grade (junior) |
 
 Belle runs the social calendar. If there is a party worth going to, she is the one deciding who gets invited.
 

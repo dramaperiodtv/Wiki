@@ -14,7 +14,7 @@
 | **Traits** | Charismatic, romantic, dramatic |
 | **Birthday** | [February 14](../birthdays.md) |
 | **Zodiac** | ♒ Aquarius: Romantic, independent, unpredictable main character |
-| **Grade** | [Add grade] |
+| **Grade** | 11th grade (junior) |
 
 Chloe is the main character and the voice of the show: she asks the verdict question at the end of most episodes.
 

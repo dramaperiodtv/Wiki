@@ -14,7 +14,7 @@
 | **Traits** | Loyal, funny, real |
 | **Birthday** | [July 7](../birthdays.md) |
 | **Zodiac** | ♋ Cancer: Loyal, affectionate, protective |
-| **Grade** | [Add grade] |
+| **Grade** | 11th grade (junior) |
 
 Will is the steady one: loyal, funny, and always real with his friends.
 

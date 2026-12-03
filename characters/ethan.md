@@ -14,7 +14,7 @@
 | **Traits** | Competitive, loyal, genuine |
 | **Birthday** | [May 16](../birthdays.md) |
 | **Zodiac** | ♉ Taurus: Competitive, determined, dependable |
-| **Grade** | [Add grade] |
+| **Grade** | 11th grade (junior) |
 
 Ethan plays to win, on the field and off it.
 

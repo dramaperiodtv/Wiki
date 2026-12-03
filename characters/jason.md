@@ -14,7 +14,7 @@
 | **Traits** | Sweet, earnest |
 | **Birthday** | [October 17](../birthdays.md) |
 | **Zodiac** | ♎ Libra: Charming, sociable, effortlessly likable |
-| **Grade** | [Add grade] |
+| **Grade** | 11th grade (junior) |
 
 Jason is new at America High, and Jade is the mentor helping him settle in.
 

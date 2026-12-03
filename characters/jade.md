@@ -14,7 +14,7 @@
 | **Traits** | Smart, loyal, unfiltered |
 | **Birthday** | [September 12](../birthdays.md) |
 | **Zodiac** | ♍ Virgo: Observant, practical, loyal and honest |
-| **Grade** | [Add grade] |
+| **Grade** | 11th grade (junior) |
 
 Jade tells it like it is, even when the truth is the last thing anyone wants to hear.
 

@@ -14,7 +14,7 @@
 | **Traits** | Risk-taking, unpredictable, fun |
 | **Birthday** | [November 28](../birthdays.md) |
 | **Zodiac** | ♐ Sagittarius: Adventurous, spontaneous, risk-taker |
-| **Grade** | [Add grade] |
+| **Grade** | 11th grade (junior) |
 
 Tucker never knows what he will do next, and neither does anyone else.
 
