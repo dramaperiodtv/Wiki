@@ -36,15 +36,6 @@ Burgundy sweater, jeans, white sneakers, gold cross necklace.
 - Episode 4 Part 2 · The Secret Admirer
 - Episode 5 · Girl, We Need to Talk… (text)
 
-## Pose sheets
-
-**jason-casual-burgundy-sweater-a**
-
-![jason-casual-burgundy-sweater-a](../images/cast-sheets/jason-casual-burgundy-sweater-a.jpg)
-
-**jason-casual-burgundy-sweater-c**
-
-![jason-casual-burgundy-sweater-c](../images/cast-sheets/jason-casual-burgundy-sweater-c.jpg)
 
 ---
-*Yearbook photo: placeholder cut from the pose sheet. Replace `images/yearbook/jason.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*
+*Yearbook photo: placeholder. Replace `images/yearbook/jason.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

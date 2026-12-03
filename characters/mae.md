@@ -41,15 +41,6 @@ Long black hair (bun or waves), very fair porcelain skin, gold hoops.
 - Episode 4 Part 1 · Roses Are Red…
 - Episode 5 · Girl, We Need to Talk…
 
-## Pose sheets
-
-**mae-america-high**
-
-![mae-america-high](../images/cast-sheets/mae-america-high.jpg)
-
-**mae-home-blue-pajamas**
-
-![mae-home-blue-pajamas](../images/cast-sheets/mae-home-blue-pajamas.jpg)
 
 ---
-*Yearbook photo: placeholder cut from the pose sheet. Replace `images/yearbook/mae.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*
+*Yearbook photo: placeholder. Replace `images/yearbook/mae.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

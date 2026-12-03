@@ -36,15 +36,6 @@ Brown curls, backwards off-white cap. Keep his original skin tone in all art.
 
 - Promo 003 "Meet the Boys"
 
-## Pose sheets
-
-**bo-grey-a-polo**
-
-![bo-grey-a-polo](../images/cast-sheets/bo-grey-a-polo.jpg)
-
-**bo-navy-hoodie**
-
-![bo-navy-hoodie](../images/cast-sheets/bo-navy-hoodie.jpg)
 
 ---
-*Yearbook photo: placeholder cut from the pose sheet. Replace `images/yearbook/bo.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*
+*Yearbook photo: placeholder. Replace `images/yearbook/bo.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

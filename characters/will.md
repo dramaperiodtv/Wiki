@@ -38,15 +38,6 @@ Short brown curls, stud earrings.
 - Episode 4 Part 2 · The Secret Admirer
 - Episode 5 · Girl, We Need to Talk… (talked about)
 
-## Pose sheets
-
-**will-green-quarter-zip**
-
-![will-green-quarter-zip](../images/cast-sheets/will-green-quarter-zip.jpg)
-
-**will-green-quarter-zip-full**
-
-![will-green-quarter-zip-full](../images/cast-sheets/will-green-quarter-zip-full.jpg)
 
 ---
-*Yearbook photo: placeholder cut from the pose sheet. Replace `images/yearbook/will.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*
+*Yearbook photo: placeholder. Replace `images/yearbook/will.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

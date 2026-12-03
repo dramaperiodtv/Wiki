@@ -42,15 +42,6 @@ Long crimped auburn waves in a high ponytail with a red scrunchie, freckles, gol
 - Episode 3 Part 2 · The Betrayal
 - Episode 4 Part 1 · Roses Are Red…
 
-## Pose sheets
-
-**riley-america-high-side**
-
-![riley-america-high-side](../images/cast-sheets/riley-america-high-side.jpg)
-
-**riley-home-pink-pajamas**
-
-![riley-home-pink-pajamas](../images/cast-sheets/riley-home-pink-pajamas.jpg)
 
 ---
-*Yearbook photo: placeholder cut from the pose sheet. Replace `images/yearbook/riley.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*
+*Yearbook photo: placeholder. Replace `images/yearbook/riley.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*
