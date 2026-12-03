@@ -11,7 +11,7 @@
 | **Name** | Parker |
 | **School** | [Sterling Crest Academy](../schools/sterling-crest-academy.md), The Spartans |
 | **Role** | The Spartan who visits |
-| **Traits** | [Add traits] |
+| **Traits** | Ambitious, polished, confident, driven |
 | **Birthday** | [January 7](../birthdays.md) |
 | **Zodiac** | ♑ Capricorn: Ambitious, polished, confident and driven |
 | **Grade** | 11th grade (junior) |
