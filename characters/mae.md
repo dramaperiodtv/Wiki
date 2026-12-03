@@ -12,7 +12,9 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Quiet Wild Card |
 | **Traits** | Sweet, observant, bold |
-| **Grade** | [Add grade] |
+| **Birthday** | [March 15](../birthdays.md) |
+| **Zodiac** | ♓ Pisces: Sweet, intuitive, mysterious and quietly bold |
+| **Grade** | 11th grade (junior) |
 
 Mae is quiet until she isn't. She notices everything, and she knows more than she says.
 
@@ -40,3 +42,7 @@ Long black hair (bun or waves), very fair porcelain skin, gold hoops.
 - Episode 3 Part 2 · The Betrayal
 - Episode 4 Part 1 · Roses Are Red…
 - Episode 5 · Girl, We Need to Talk…
+
+
+---
+*Yearbook photo: placeholder. Replace `images/yearbook/mae.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

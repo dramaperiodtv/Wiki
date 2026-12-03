@@ -12,7 +12,9 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Athlete |
 | **Traits** | Competitive, loyal, genuine |
-| **Grade** | [Add grade] |
+| **Birthday** | [May 16](../birthdays.md) |
+| **Zodiac** | ♉ Taurus: Competitive, determined, dependable |
+| **Grade** | 11th grade (junior) |
 
 Ethan plays to win, on the field and off it.
 
@@ -36,3 +38,7 @@ Sandy-blonde curls, light freckles.
 
 - Episode 2 Part 1 · My Two Best Friends Are Dating?!
 - Episode 2 Part 2 · The Confession
+
+
+---
+*Yearbook photo: placeholder. Replace `images/yearbook/ethan.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

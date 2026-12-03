@@ -12,7 +12,9 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Realist |
 | **Traits** | Smart, loyal, unfiltered |
-| **Grade** | [Add grade] |
+| **Birthday** | [September 12](../birthdays.md) |
+| **Zodiac** | ♍ Virgo: Observant, practical, loyal and honest |
+| **Grade** | 11th grade (junior) |
 
 Jade tells it like it is, even when the truth is the last thing anyone wants to hear.
 
@@ -44,3 +46,7 @@ Long dark curls, worn down, in a ponytail or in braids, gold hoops.
 - Episode 4 Part 1 · Roses Are Red…
 - Episode 4 Part 2 · The Secret Admirer
 - Episode 5 · Girl, We Need to Talk…
+
+
+---
+*Yearbook photo: placeholder. Replace `images/yearbook/jade.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

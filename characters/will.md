@@ -12,7 +12,9 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Heart |
 | **Traits** | Loyal, funny, real |
-| **Grade** | [Add grade] |
+| **Birthday** | [July 7](../birthdays.md) |
+| **Zodiac** | ♋ Cancer: Loyal, affectionate, protective |
+| **Grade** | 11th grade (junior) |
 
 Will is the steady one: loyal, funny, and always real with his friends.
 
@@ -37,3 +39,7 @@ Short brown curls, stud earrings.
 - Episode 4 Part 1 · Roses Are Red…
 - Episode 4 Part 2 · The Secret Admirer
 - Episode 5 · Girl, We Need to Talk… (talked about)
+
+
+---
+*Yearbook photo: placeholder. Replace `images/yearbook/will.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

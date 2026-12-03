@@ -12,7 +12,9 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Smooth Talker |
 | **Traits** | Confident, charming, social |
-| **Grade** | [Add grade] |
+| **Birthday** | [June 11](../birthdays.md) |
+| **Zodiac** | ♊ Gemini: Charming, flirtatious, smooth talker |
+| **Grade** | 11th grade (junior) |
 
 Bo can talk his way into, or out of, anything.
 
@@ -35,3 +37,7 @@ Brown curls, backwards off-white cap. Keep his original skin tone in all art.
 ## Episodes
 
 - Promo 003 "Meet the Boys"
+
+
+---
+*Yearbook photo: placeholder. Replace `images/yearbook/bo.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

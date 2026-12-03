@@ -12,7 +12,9 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The It Girl |
 | **Traits** | Polished, popular, influential |
-| **Grade** | [Add grade] |
+| **Birthday** | [August 9](../birthdays.md) |
+| **Zodiac** | ♌ Leo: Glamorous, confident, loves attention and being the It Girl |
+| **Grade** | 11th grade (junior) |
 
 Belle runs the social calendar. If there is a party worth going to, she is the one deciding who gets invited.
 
@@ -42,3 +44,7 @@ Long honey-blonde waves, white sunglasses on her head, pearl hoops. Eye color (b
 - Episode 3 Part 2 · The Betrayal
 - Episode 4 Part 1 · Roses Are Red…
 - Episode 4 Part 2 · The Secret Admirer
+
+
+---
+*Yearbook photo: placeholder. Replace `images/yearbook/belle.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

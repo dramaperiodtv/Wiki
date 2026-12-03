@@ -34,6 +34,8 @@ The four boys in their orbit.
 <tr><td align="center" width="33%"><a href="characters/parker.md"><img src="images/yearbook/parker.jpg" width="180" alt="Parker"></a><br><b><a href="characters/parker.md">Parker</a></b><br><sub>The Spartan who visits</sub></td></tr>
 </table>
 
+Every character's birthday and zodiac sign is on the [Birthday calendar](birthdays.md).
+
 ## Relationships at a glance
 
 | Pair or group | Status | What it drives |

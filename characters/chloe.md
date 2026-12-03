@@ -12,9 +12,11 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Main Character |
 | **Traits** | Charismatic, romantic, dramatic |
-| **Grade** | [Add grade] |
+| **Birthday** | [February 14](../birthdays.md) |
+| **Zodiac** | ♒ Aquarius: Romantic, independent, unpredictable main character |
+| **Grade** | 11th grade (junior) |
 
-Chloe is the main character and the voice of the show: she asks the verdict question at the end of most episodes. When she does something that upsets someone, she gets the line every episode is built around (see [Catchphrase](../glossary.md#the-catchphrase)).
+Chloe is the main character and the voice of the show: she asks the verdict question at the end of most episodes.
 
 <br clear="right">
 
@@ -44,3 +46,7 @@ Blonde curly updo, blue eyes, gold hoops and layered heart necklaces. Her signat
 - Episode 4 Part 1 · Roses Are Red…
 - Episode 4 Part 2 · The Secret Admirer
 - Episode 5 · Girl, We Need to Talk… (voice-over verdict)
+
+
+---
+*Yearbook photo: placeholder. Replace `images/yearbook/chloe.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*

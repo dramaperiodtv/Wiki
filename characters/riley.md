@@ -12,7 +12,9 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Chaos Queen |
 | **Traits** | Funny, impulsive, fearless |
-| **Grade** | [Add grade] |
+| **Birthday** | [April 8](../birthdays.md) |
+| **Zodiac** | ♈ Aries: Fearless, impulsive, thrives on chaos |
+| **Grade** | 11th grade (junior) |
 
 If there is a video, a screenshot or a secret, Riley has it, and she is usually the one who reveals the drama.
 
@@ -41,3 +43,7 @@ Long crimped auburn waves in a high ponytail with a red scrunchie, freckles, gol
 - Episode 3 Part 1 · You're Not Invited
 - Episode 3 Part 2 · The Betrayal
 - Episode 4 Part 1 · Roses Are Red…
+
+
+---
+*Yearbook photo: placeholder. Replace `images/yearbook/riley.jpg` with the yearbook portrait (same name, 3:4) and every page picks it up.*
