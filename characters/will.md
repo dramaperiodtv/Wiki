@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Heart |
 | **Traits** | Loyal, funny, real |
+| **Birthday** | [July 7](../birthdays.md) |
+| **Zodiac** | ♋ Cancer: Loyal, affectionate, protective |
 | **Grade** | [Add grade] |
 
 Will is the steady one: loyal, funny, and always real with his friends.

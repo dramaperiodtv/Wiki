@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Athlete |
 | **Traits** | Competitive, loyal, genuine |
+| **Birthday** | [May 16](../birthdays.md) |
+| **Zodiac** | ♉ Taurus: Competitive, determined, dependable |
 | **Grade** | [Add grade] |
 
 Ethan plays to win, on the field and off it.

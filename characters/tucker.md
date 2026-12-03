@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Wild Card |
 | **Traits** | Risk-taking, unpredictable, fun |
+| **Birthday** | [November 28](../birthdays.md) |
+| **Zodiac** | ♐ Sagittarius: Adventurous, spontaneous, risk-taker |
 | **Grade** | [Add grade] |
 
 Tucker never knows what he will do next, and neither does anyone else.

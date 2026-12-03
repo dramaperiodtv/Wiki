@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Chaos Queen |
 | **Traits** | Funny, impulsive, fearless |
+| **Birthday** | [April 8](../birthdays.md) |
+| **Zodiac** | ♈ Aries: Fearless, impulsive, thrives on chaos |
 | **Grade** | [Add grade] |
 
 If there is a video, a screenshot or a secret, Riley has it, and she is usually the one who reveals the drama.

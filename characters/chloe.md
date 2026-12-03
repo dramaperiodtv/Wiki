@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Main Character |
 | **Traits** | Charismatic, romantic, dramatic |
+| **Birthday** | [February 14](../birthdays.md) |
+| **Zodiac** | ♒ Aquarius: Romantic, independent, unpredictable main character |
 | **Grade** | [Add grade] |
 
 Chloe is the main character and the voice of the show: she asks the verdict question at the end of most episodes.

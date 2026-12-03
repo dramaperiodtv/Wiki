@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Realist |
 | **Traits** | Smart, loyal, unfiltered |
+| **Birthday** | [September 12](../birthdays.md) |
+| **Zodiac** | ♍ Virgo: Observant, practical, loyal and honest |
 | **Grade** | [Add grade] |
 
 Jade tells it like it is, even when the truth is the last thing anyone wants to hear.

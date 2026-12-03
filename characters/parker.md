@@ -12,6 +12,8 @@
 | **School** | [Sterling Crest Academy](../schools/sterling-crest-academy.md), The Spartans |
 | **Role** | The Spartan who visits |
 | **Traits** | [Add traits] |
+| **Birthday** | [January 7](../birthdays.md) |
+| **Zodiac** | ♑ Capricorn: Ambitious, polished, confident and driven |
 | **Grade** | [Add grade] |
 
 Parker is the first student from the rival school, added November 30, 2026. Her story hasn't been written yet. (Not to be confused with the early working name of Chloe, who was briefly called Parker.)

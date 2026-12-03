@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The New Student |
 | **Traits** | Sweet, earnest |
+| **Birthday** | [October 17](../birthdays.md) |
+| **Zodiac** | ♎ Libra: Charming, sociable, effortlessly likable |
 | **Grade** | [Add grade] |
 
 Jason is new at America High, and Jade is the mentor helping him settle in.

@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The It Girl |
 | **Traits** | Polished, popular, influential |
+| **Birthday** | [August 9](../birthdays.md) |
+| **Zodiac** | ♌ Leo: Glamorous, confident, loves attention and being the It Girl |
 | **Grade** | [Add grade] |
 
 Belle runs the social calendar. If there is a party worth going to, she is the one deciding who gets invited.

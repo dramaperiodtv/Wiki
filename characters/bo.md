@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Smooth Talker |
 | **Traits** | Confident, charming, social |
+| **Birthday** | [June 11](../birthdays.md) |
+| **Zodiac** | ♊ Gemini: Charming, flirtatious, smooth talker |
 | **Grade** | [Add grade] |
 
 Bo can talk his way into, or out of, anything.

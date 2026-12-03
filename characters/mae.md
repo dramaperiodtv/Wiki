@@ -12,6 +12,8 @@
 | **School** | [America High School](../schools/america-high.md), The Wolves |
 | **Role** | The Quiet Wild Card |
 | **Traits** | Sweet, observant, bold |
+| **Birthday** | [March 15](../birthdays.md) |
+| **Zodiac** | ♓ Pisces: Sweet, intuitive, mysterious and quietly bold |
 | **Grade** | [Add grade] |
 
 Mae is quiet until she isn't. She notices everything, and she knows more than she says.
